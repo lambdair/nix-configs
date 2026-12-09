@@ -8,27 +8,27 @@
 {
   agent-toolkit-for-aws = {
     pname = "agent-toolkit-for-aws";
-    version = "759995b12a94e97b580dc4d8ad53ac1426495193";
+    version = "c24053b6a2a9135b99b12d8226da3c1e1fb61c97";
     src = fetchFromGitHub {
       owner = "aws";
       repo = "agent-toolkit-for-aws";
-      rev = "759995b12a94e97b580dc4d8ad53ac1426495193";
+      rev = "c24053b6a2a9135b99b12d8226da3c1e1fb61c97";
       fetchSubmodules = false;
-      sha256 = "sha256-QDQpkbdBZy3tP1kY0ApZ+/qsRzDmWDqTGqI5zfHlliE=";
+      sha256 = "sha256-KDlwIjNsST6NKZ/KmWxC5UB3E1C4VeR0YkZ2JdaNbWU=";
     };
-    date = "2026-12-01";
+    date = "2026-12-08";
   };
   bento = {
     pname = "bento";
-    version = "86fb9bc70a2ebb6673696bde86f5a0ad06e16736";
+    version = "41b0fcd2c215c404f03f231b23a942182f0c8eb6";
     src = fetchFromGitHub {
       owner = "nyblnet";
       repo = "bento";
-      rev = "86fb9bc70a2ebb6673696bde86f5a0ad06e16736";
+      rev = "41b0fcd2c215c404f03f231b23a942182f0c8eb6";
       fetchSubmodules = false;
-      sha256 = "sha256-uybJ7wvYJ8OrkQdvZtw3zy0Z0FmPjr78GvdsWNE78Ig=";
+      sha256 = "sha256-KyBONT9i4Er60/94Ty+o8qTpC9HyT9RUXfn1HIYvqEI=";
     };
-    date = "2026-12-01";
+    date = "2026-12-07";
   };
   claude-image-view = {
     pname = "claude-image-view";
@@ -56,15 +56,15 @@
   };
   cursor-plugins = {
     pname = "cursor-plugins";
-    version = "398a4386fc824cb5e5aa538b156fccc93c73857a";
+    version = "faa9c56d0f8034ef75948c7f0dc411ff2d950251";
     src = fetchFromGitHub {
       owner = "cursor";
       repo = "plugins";
-      rev = "398a4386fc824cb5e5aa538b156fccc93c73857a";
+      rev = "faa9c56d0f8034ef75948c7f0dc411ff2d950251";
       fetchSubmodules = false;
-      sha256 = "sha256-tJgX4Z8cInLlgGa9bqouFTi/Hj0LRMKHho81yjyV2HQ=";
+      sha256 = "sha256-hjwTUItG69JU0SgqrxOkN9PQD3BPN9KpCE8CbsqjMSQ=";
     };
-    date = "2026-12-01";
+    date = "2026-12-08";
   };
   fixw = {
     pname = "fixw";
@@ -92,22 +92,22 @@
   };
   helix-steel = {
     pname = "helix-steel";
-    version = "8c381ba3783046fe75c5fef7df6966711c1ff860";
+    version = "6be323a8a3f018a13a7809bd922bb21bc0dcb297";
     src = fetchFromGitHub {
       owner = "mattwparas";
       repo = "helix";
-      rev = "8c381ba3783046fe75c5fef7df6966711c1ff860";
+      rev = "6be323a8a3f018a13a7809bd922bb21bc0dcb297";
       fetchSubmodules = false;
-      sha256 = "sha256-NpYVWxEGnc3OmFeKH27CyHxYk+XScU/TA/+1gPAB9GU=";
+      sha256 = "sha256-Jz6ZjvRdWVAKNXx7UI7tnXUGNpnupezXeZkz9Q+Q51c=";
     };
-    date = "2026-11-20";
+    date = "2026-12-03";
   };
   heptabase = {
     pname = "heptabase";
-    version = "1.118.2";
+    version = "1.119.2";
     src = fetchurl {
-      url = "https://github.com/heptameta/project-meta/releases/download/v1.118.2/Heptabase-1.118.2.AppImage";
-      sha256 = "sha256-HAj9XLYTIJDGCL5AD58PoH4YBjaYBFHXnV+CsoaPdeQ=";
+      url = "https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2.AppImage";
+      sha256 = "sha256-4n9PUjsGes+5ikCOXmFW7sK8Ohjpc63HOwXyaxQfG2o=";
     };
   };
   heptabase-cli-skills = {
@@ -132,15 +132,15 @@
   };
   i-have-adhd = {
     pname = "i-have-adhd";
-    version = "08ef2113990e2578f5f3097763211f0d53dc0f87";
+    version = "e32d02007cdb317887b52327ea66da0cc9c7a319";
     src = fetchFromGitHub {
       owner = "ayghri";
       repo = "i-have-adhd";
-      rev = "08ef2113990e2578f5f3097763211f0d53dc0f87";
+      rev = "e32d02007cdb317887b52327ea66da0cc9c7a319";
       fetchSubmodules = false;
-      sha256 = "sha256-yI2h/hKjkqL1cqfaILCgeOmbV52kpz8Hl04lRG3SIFk=";
+      sha256 = "sha256-khU2HZcuh6zT1n8dUPbbLC1RtB+Yajmngq3/eOd0Cn4=";
     };
-    date = "2026-12-01";
+    date = "2026-12-08";
   };
   jj-mode = {
     pname = "jj-mode";
@@ -234,15 +234,15 @@
   };
   racket-langserver = {
     pname = "racket-langserver";
-    version = "66aff6ad0f392edae802a370c04ce52e619c0edb";
+    version = "d4da1df88b98a43848524108518558d1fb0cbc8a";
     src = fetchFromGitHub {
       owner = "jeapostrophe";
       repo = "racket-langserver";
-      rev = "66aff6ad0f392edae802a370c04ce52e619c0edb";
+      rev = "d4da1df88b98a43848524108518558d1fb0cbc8a";
       fetchSubmodules = false;
-      sha256 = "sha256-8xlG1xrCznI8dVcX6UK5vXB/GS4C0F7M37leFYe7k3s=";
+      sha256 = "sha256-O7KzMge5io+qLafJHR45XAzVwi7UYTPQiGEK5oOxwyQ=";
     };
-    date = "2026-12-01";
+    date = "2026-12-05";
   };
   repl-ui-hx = {
     pname = "repl-ui-hx";
@@ -310,23 +310,23 @@
   };
   tolaria = {
     pname = "tolaria";
-    version = "2026.11.29";
+    version = "2026.12.4";
     src = fetchurl {
-      url = "https://github.com/refactoringhq/tolaria/releases/latest/download/Tolaria_2026.11.29_amd64.AppImage";
-      sha256 = "sha256-DTNWaHre0a4/ikTL8+y5g84Z8aPKAbsNZV8a5j5UVfY=";
+      url = "https://github.com/refactoringhq/tolaria/releases/latest/download/Tolaria_2026.12.4_amd64.AppImage";
+      sha256 = "sha256-/M1i79i/+qf6giPSpPBq89kLcsU91htOdp+Nd2IsYsw=";
     };
   };
   tree-sitter-moonbit = {
     pname = "tree-sitter-moonbit";
-    version = "dd8c9ebab659cf5cd039342704e42aca88b2b34a";
+    version = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52";
     src = fetchFromGitHub {
       owner = "moonbitlang";
       repo = "tree-sitter-moonbit";
-      rev = "dd8c9ebab659cf5cd039342704e42aca88b2b34a";
+      rev = "dfd97c9a2556bea9b1a72b193f8c61fb447aba52";
       fetchSubmodules = false;
-      sha256 = "sha256-z912UtIX8619N3rVlX0xhCv3vB0M+xc+e+pgn9UUyGU=";
+      sha256 = "sha256-rCwg+RwUXzSjxKGnsT7Tp4UZLTCOa9nM7nG5KiN9/ms=";
     };
-    date = "2026-11-18";
+    date = "2026-12-08";
   };
   ui-utils-hx = {
     pname = "ui-utils-hx";
@@ -343,15 +343,15 @@
   };
   yomiyasu = {
     pname = "yomiyasu";
-    version = "3979c750b5e1fe9892bd47bb354f0fb51d534ff2";
+    version = "5477b4b9da5a08efce256abb1bb64174315fe78e";
     src = fetchFromGitHub {
       owner = "nanaism";
       repo = "yomiyasu";
-      rev = "3979c750b5e1fe9892bd47bb354f0fb51d534ff2";
+      rev = "5477b4b9da5a08efce256abb1bb64174315fe78e";
       fetchSubmodules = false;
-      sha256 = "sha256-fFMFGMrXDIhUTHnzn/wFU3rRw2mFw2diGf2lT9iXxiw=";
+      sha256 = "sha256-4MHI92PN501wqQpDaZ68qMymjU1aP5G25Dz4OfRyDtA=";
     };
-    date = "2026-11-25";
+    date = "2026-12-08";
   };
   zmk-battery-center-linux = {
     pname = "zmk-battery-center-linux";
