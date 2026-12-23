@@ -8,27 +8,27 @@
 {
   agent-toolkit-for-aws = {
     pname = "agent-toolkit-for-aws";
-    version = "759995b12a94e97b580dc4d8ad53ac1426495193";
+    version = "a3d724ceaeef745546240d3df0542f1c459874f2";
     src = fetchFromGitHub {
       owner = "aws";
       repo = "agent-toolkit-for-aws";
-      rev = "759995b12a94e97b580dc4d8ad53ac1426495193";
+      rev = "a3d724ceaeef745546240d3df0542f1c459874f2";
       fetchSubmodules = false;
-      sha256 = "sha256-QDQpkbdBZy3tP1kY0ApZ+/qsRzDmWDqTGqI5zfHlliE=";
+      sha256 = "sha256-TtMcwP6k77bsdC1x3dt8NqL+o3ZkdbVXUqCpSsT34cY=";
     };
-    date = "2026-12-01";
+    date = "2026-12-22";
   };
   bento = {
     pname = "bento";
-    version = "86fb9bc70a2ebb6673696bde86f5a0ad06e16736";
+    version = "2fffc69df1bbd25415813eef452e0ec7d082498f";
     src = fetchFromGitHub {
       owner = "nyblnet";
       repo = "bento";
-      rev = "86fb9bc70a2ebb6673696bde86f5a0ad06e16736";
+      rev = "2fffc69df1bbd25415813eef452e0ec7d082498f";
       fetchSubmodules = false;
-      sha256 = "sha256-uybJ7wvYJ8OrkQdvZtw3zy0Z0FmPjr78GvdsWNE78Ig=";
+      sha256 = "sha256-VGHnSNDzcmvdF8vJU4JhWHJ17xauVX0n6V2dxk14CHA=";
     };
-    date = "2026-12-01";
+    date = "2026-12-14";
   };
   claude-image-view = {
     pname = "claude-image-view";
@@ -56,15 +56,15 @@
   };
   cursor-plugins = {
     pname = "cursor-plugins";
-    version = "398a4386fc824cb5e5aa538b156fccc93c73857a";
+    version = "48669ee2546d78385e7ef9373fa389050f03b910";
     src = fetchFromGitHub {
       owner = "cursor";
       repo = "plugins";
-      rev = "398a4386fc824cb5e5aa538b156fccc93c73857a";
+      rev = "48669ee2546d78385e7ef9373fa389050f03b910";
       fetchSubmodules = false;
-      sha256 = "sha256-tJgX4Z8cInLlgGa9bqouFTi/Hj0LRMKHho81yjyV2HQ=";
+      sha256 = "sha256-73udy7y/NoksawMpgKIuV0ccnSbID2OWdiRgZeH5+eA=";
     };
-    date = "2026-12-01";
+    date = "2026-12-22";
   };
   fixw = {
     pname = "fixw";
@@ -92,22 +92,22 @@
   };
   helix-steel = {
     pname = "helix-steel";
-    version = "8c381ba3783046fe75c5fef7df6966711c1ff860";
+    version = "6be323a8a3f018a13a7809bd922bb21bc0dcb297";
     src = fetchFromGitHub {
       owner = "mattwparas";
       repo = "helix";
-      rev = "8c381ba3783046fe75c5fef7df6966711c1ff860";
+      rev = "6be323a8a3f018a13a7809bd922bb21bc0dcb297";
       fetchSubmodules = false;
-      sha256 = "sha256-NpYVWxEGnc3OmFeKH27CyHxYk+XScU/TA/+1gPAB9GU=";
+      sha256 = "sha256-Jz6ZjvRdWVAKNXx7UI7tnXUGNpnupezXeZkz9Q+Q51c=";
     };
-    date = "2026-11-20";
+    date = "2026-12-03";
   };
   heptabase = {
     pname = "heptabase";
-    version = "1.118.2";
+    version = "1.120.1";
     src = fetchurl {
-      url = "https://github.com/heptameta/project-meta/releases/download/v1.118.2/Heptabase-1.118.2.AppImage";
-      sha256 = "sha256-HAj9XLYTIJDGCL5AD58PoH4YBjaYBFHXnV+CsoaPdeQ=";
+      url = "https://github.com/heptameta/project-meta/releases/download/v1.120.1/Heptabase-1.120.1.AppImage";
+      sha256 = "sha256-gt/pH9Zgl1KnYfnc4TVwjCmNFYmrMsbuZAJBna2RVeU=";
     };
   };
   heptabase-cli-skills = {
@@ -132,15 +132,15 @@
   };
   i-have-adhd = {
     pname = "i-have-adhd";
-    version = "08ef2113990e2578f5f3097763211f0d53dc0f87";
+    version = "658a9d0ff51e087300d864d8fa3569426337f997";
     src = fetchFromGitHub {
       owner = "ayghri";
       repo = "i-have-adhd";
-      rev = "08ef2113990e2578f5f3097763211f0d53dc0f87";
+      rev = "658a9d0ff51e087300d864d8fa3569426337f997";
       fetchSubmodules = false;
-      sha256 = "sha256-yI2h/hKjkqL1cqfaILCgeOmbV52kpz8Hl04lRG3SIFk=";
+      sha256 = "sha256-CflypQ4xAqRdxFW9/PaPawlDcl1r80Se/qdPxitKbB8=";
     };
-    date = "2026-12-01";
+    date = "2026-12-10";
   };
   jj-mode = {
     pname = "jj-mode";
@@ -214,15 +214,15 @@
   };
   moonbit-skills = {
     pname = "moonbit-skills";
-    version = "cc5435cb236fb92b144ccd46773adfe5502a42c6";
+    version = "964304f806ba0892f2df26bfa41259e1e8116ce4";
     src = fetchFromGitHub {
       owner = "moonbitlang";
       repo = "skills";
-      rev = "cc5435cb236fb92b144ccd46773adfe5502a42c6";
+      rev = "964304f806ba0892f2df26bfa41259e1e8116ce4";
       fetchSubmodules = false;
-      sha256 = "sha256-tmgRzm0YaW+RUvaswBj68z+eZ8HlxY2M8yTyf4jGC84=";
+      sha256 = "sha256-Vs+nzl0NXewgcGwwQq8Lk6RZPqpGFCyYiTYDNYn9e3I=";
     };
-    date = "2026-11-18";
+    date = "2026-12-17";
   };
   overeasy = {
     pname = "overeasy";
@@ -234,15 +234,15 @@
   };
   racket-langserver = {
     pname = "racket-langserver";
-    version = "66aff6ad0f392edae802a370c04ce52e619c0edb";
+    version = "2b809880fd805af8192e8c3efde0403b8a0cf9b4";
     src = fetchFromGitHub {
       owner = "jeapostrophe";
       repo = "racket-langserver";
-      rev = "66aff6ad0f392edae802a370c04ce52e619c0edb";
+      rev = "2b809880fd805af8192e8c3efde0403b8a0cf9b4";
       fetchSubmodules = false;
-      sha256 = "sha256-8xlG1xrCznI8dVcX6UK5vXB/GS4C0F7M37leFYe7k3s=";
+      sha256 = "sha256-M5FvqoZGPGIWL6y3Ixxh+n9il75kY3byy0T/2Thc2o0=";
     };
-    date = "2026-12-01";
+    date = "2026-12-16";
   };
   repl-ui-hx = {
     pname = "repl-ui-hx";
@@ -298,35 +298,35 @@
   };
   superpowers = {
     pname = "superpowers";
-    version = "22f0b463e7a5e579904dd6211a520321035526f7";
+    version = "522986dabe61efd8bee711a6ffe30df679cf6195";
     src = fetchFromGitHub {
       owner = "obra";
       repo = "superpowers";
-      rev = "22f0b463e7a5e579904dd6211a520321035526f7";
+      rev = "522986dabe61efd8bee711a6ffe30df679cf6195";
       fetchSubmodules = false;
-      sha256 = "sha256-rP5YsyGuPd9YSW/Fj3aukrq1bLuV+nwwQMK4JaZQgkI=";
+      sha256 = "sha256-uAzQlxQtuWLyT1XQqm/NOSzkT5TXpQgWLH+tUWMiXSM=";
     };
-    date = "2026-11-03";
+    date = "2026-12-11";
   };
   tolaria = {
     pname = "tolaria";
-    version = "2026.11.29";
+    version = "2026.12.4";
     src = fetchurl {
-      url = "https://github.com/refactoringhq/tolaria/releases/latest/download/Tolaria_2026.11.29_amd64.AppImage";
-      sha256 = "sha256-DTNWaHre0a4/ikTL8+y5g84Z8aPKAbsNZV8a5j5UVfY=";
+      url = "https://github.com/refactoringhq/tolaria/releases/latest/download/Tolaria_2026.12.4_amd64.AppImage";
+      sha256 = "sha256-/M1i79i/+qf6giPSpPBq89kLcsU91htOdp+Nd2IsYsw=";
     };
   };
   tree-sitter-moonbit = {
     pname = "tree-sitter-moonbit";
-    version = "dd8c9ebab659cf5cd039342704e42aca88b2b34a";
+    version = "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33";
     src = fetchFromGitHub {
       owner = "moonbitlang";
       repo = "tree-sitter-moonbit";
-      rev = "dd8c9ebab659cf5cd039342704e42aca88b2b34a";
+      rev = "98afc8aa436f1dba3eb7f8bcd8a77322a5af7d33";
       fetchSubmodules = false;
-      sha256 = "sha256-z912UtIX8619N3rVlX0xhCv3vB0M+xc+e+pgn9UUyGU=";
+      sha256 = "sha256-S/LH81f+fcVzWmk0BWL+DVZHt6E26odZsbdBp5HMHN0=";
     };
-    date = "2026-11-18";
+    date = "2026-12-21";
   };
   ui-utils-hx = {
     pname = "ui-utils-hx";
@@ -343,15 +343,15 @@
   };
   yomiyasu = {
     pname = "yomiyasu";
-    version = "3979c750b5e1fe9892bd47bb354f0fb51d534ff2";
+    version = "d0cb703cbca12320bbd800bd7a3ec3fd35a03288";
     src = fetchFromGitHub {
       owner = "nanaism";
       repo = "yomiyasu";
-      rev = "3979c750b5e1fe9892bd47bb354f0fb51d534ff2";
+      rev = "d0cb703cbca12320bbd800bd7a3ec3fd35a03288";
       fetchSubmodules = false;
-      sha256 = "sha256-fFMFGMrXDIhUTHnzn/wFU3rRw2mFw2diGf2lT9iXxiw=";
+      sha256 = "sha256-1CZSVUbrvraAUtgPDS9ktlnRURjyV3xz4aVUeyThLzE=";
     };
-    date = "2026-11-25";
+    date = "2026-12-20";
   };
   zmk-battery-center-linux = {
     pname = "zmk-battery-center-linux";
